@@ -56,3 +56,6 @@ Chrome / Brave / Edge: [Chrome Web Store](https://chromewebstore.google.com/deta
 
 ### Spotify Playing 🎧
 [![Spotify](https://novatorem-five-hazel.vercel.app/api/spotify/?background_color=0d1117&border_color=ffffff)](https://open.spotify.com/user/master911911)
+
+### Support ☕
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/0xkivous)

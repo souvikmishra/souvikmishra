@@ -20,6 +20,7 @@
 </a>
 
 **Hide Shorts for YouTube, and see what your feed is made of.**
+
 Chrome / Brave / Edge: [Chrome Web Store](https://chromewebstore.google.com/detail/jljikojfmdggadlhhbnckfdfkofnhflg) · Firefox: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/byte-hide-shorts-for-youtube/) · [Source](https://github.com/souvikmishra/byte)
 
 ### Tech I work with

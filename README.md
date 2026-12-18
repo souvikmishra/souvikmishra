@@ -19,8 +19,7 @@
   </picture>
 </a>
 
-**Hide Shorts for YouTube, and see what your feed is made of.**  
-A free, open-source browser extension that removes Shorts, keeps your video playing in the corner while you search, lets you set videos per row, and shows which channels fill your feed. No accounts, no tracking — nothing leaves your browser.
+**Hide Shorts for YouTube, and see what your feed is made of.**
 
 **Chrome / Brave / Edge:** [Chrome Web Store](https://chromewebstore.google.com/detail/jljikojfmdggadlhhbnckfdfkofnhflg) · **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/byte-hide-shorts-for-youtube/) · [Source](https://github.com/souvikmishra/byte)
 

@@ -58,4 +58,4 @@ Chrome / Brave / Edge: [Chrome Web Store](https://chromewebstore.google.com/deta
 [![Spotify](https://novatorem-five-hazel.vercel.app/api/spotify/?background_color=0d1117&border_color=ffffff)](https://open.spotify.com/user/master911911)
 
 ### Support ☕
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/0xkivous)
+<a href="https://buymeacoffee.com/0xkivous" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="42"></a>
